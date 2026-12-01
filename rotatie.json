@@ -122,5 +122,34 @@
    "text": "Garsonieră 22 mp, Sector 3.\nEtaj 6/10, aproape de hipermarket. Vânzare sau schimb.\nPreț: 46.000 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#garsoniera #imobiliare #bucuresti #sector3"
   }
  ],
- "note": "Proprietatile 1-7: 2 pe zi (09:30 si 19:30), 1 sfat la 13:30. Nu se foloseste poza 05_etaj_hol_birouri (veche) si nici p6-07/p6-09. Proprietate-5 = DE INCHIRIAT. Doar 'Sector 3', fara cartier/statie."
+ "note": "Proprietatile 1-7: 2 pe zi (09:30 si 19:30), 1 sfat la 13:30. Nu se foloseste poza 05_etaj_hol_birouri (veche) si nici p6-07/p6-09. Proprietate-5 = DE INCHIRIAT. Doar 'Sector 3', fara cartier/statie.",
+ "carusele": [
+  {
+   "id": "o-zi-in-2-ore",
+   "imagini": [
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_01.jpg",
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_02.jpg",
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_03.jpg",
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_04.jpg",
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_05.jpg",
+    "carusele/o-zi-in-2-ore/o-zi-in-2-ore_06.jpg"
+   ],
+   "text": "Nu ai nevoie de 8 ore pe zi. Ai nevoie de 2 ore bine folosite. ⏰\n09:00 – câteva telefoane scurte\n13:00 – anunțurile, de pe telefon\n17:30 – o vizionare\n21:00 – o postare\nAsta poate fi ziua ta de agent imobiliar. Scrie AGENT în comentarii și îți spun cum începi.\n📞 Sună sau WhatsApp: 0762 051 581\n#agentimobiliar #venitextra #lucrudeacasa #imobiliarebucuresti"
+  },
+  {
+   "id": "fara-facultate",
+   "imagini": [
+    "carusele/fara-facultate/fara-facultate_01.jpg",
+    "carusele/fara-facultate/fara-facultate_02.jpg",
+    "carusele/fara-facultate/fara-facultate_03.jpg",
+    "carusele/fara-facultate/fara-facultate_04.jpg"
+   ],
+   "text": "„Nu am facultate, deci nu pot.” Am auzit asta de multe ori.\nCa să devii agent imobiliar îți trebuie un telefon, un plan simplu și pe cineva care să te sprijine. Restul se învață.\nPlanul și sprijinul ți le dau eu. Scrie AGENT în comentarii.\n📞 Sună sau WhatsApp: 0762 051 581\n#agentimobiliar #faraexperienta #carieranoua #imobiliare #bucuresti"
+  }
+ ],
+ "calendar_carusel": {
+  "miercuri": "o-zi-in-2-ore",
+  "sambata": "fara-facultate",
+  "comentariu": "Doar Facebook si Instagram, la 13:30, in locul filmuletului de sfat; TikTok ramane cu filmuletul. Daca Buffer da eroare la imagini multiple, foloseste filmuletul devino-agent si noteaza in De facut."
+ }
 }
