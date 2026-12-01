@@ -23,6 +23,11 @@ def wrap(d, text, f, maxw):
 def imbunatateste(img):
     """Corectie realista (nu schimba proprietatea): contrast automat, lumina usor ridicata daca poza e intunecata,
     culori putin mai vii, claritate fina. Acelasi aspect pentru toate pozele."""
+    try:
+        from imbunatatire import imbunatateste_foto   # tratament complet (OpenCV)
+        return imbunatateste_foto(img)
+    except ImportError:
+        pass
     from PIL import ImageOps, ImageEnhance, ImageStat
     im = ImageOps.autocontrast(img.convert("RGB"), cutoff=1)
     lum = ImageStat.Stat(im.convert("L")).mean[0]
