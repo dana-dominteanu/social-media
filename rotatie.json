@@ -1,0 +1,89 @@
+{
+ "baza_url": "https://raw.githubusercontent.com/dana-dominteanu/social-media/main/",
+ "ore": [
+  "09:30",
+  "13:30",
+  "19:30"
+ ],
+ "fus": "Europe/Bucharest (+02:00 iarna, +03:00 vara)",
+ "canale": {
+  "facebook": "6b0e85b88541f09ecb0602cb",
+  "instagram": "6b0e85f48541f09ecb06048d",
+  "tiktok": "6b0e86298541f09ecb06060b"
+ },
+ "calendar_zi_saptamana": {
+  "luni": [
+   "proprietate-1",
+   "sfat-vanzatori",
+   "cum-lucrez"
+  ],
+  "marti": [
+   "sfat-vanzatori",
+   "proprietate-1",
+   "cifrele-mele"
+  ],
+  "miercuri": [
+   "devino-agent",
+   "sfat-cumparatori",
+   "proprietate-1"
+  ],
+  "joi": [
+   "proprietate-1",
+   "devino-agent",
+   "cum-lucrez"
+  ],
+  "vineri": [
+   "sfat-cumparatori",
+   "proprietate-1",
+   "sfat-vanzatori"
+  ],
+  "sambata": [
+   "cum-lucrez",
+   "devino-agent",
+   "proprietate-1"
+  ],
+  "duminica": [
+   "cifrele-mele",
+   "sfat-cumparatori",
+   "proprietate-1"
+  ]
+ },
+ "filmulete": [
+  {
+   "id": "proprietate-1",
+   "fisier": "filmulete/proprietate-1-v3.mp4",
+   "tip": "proprietate",
+   "text": "Clădire P+1 de vânzare, Sector 6.\n330 mp construiți, 270 mp utili, două intrări separate, 3 locuri de parcare.\nDeja închiriată. Preț: 359.900 €.\nProgramează o vizionare: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#spatiucomercial #imobiliare #bucuresti #investitii"
+  },
+  {
+   "id": "sfat-vanzatori",
+   "fisier": "filmulete/sfat-vanzatori.mp4",
+   "tip": "sfat vanzatori",
+   "text": "Cea mai mare greșeală când vinzi: prețul pus „din burtă”.\nUn preț prea mare ține anunțul luni de zile și scade încrederea cumpărătorilor.\nEu compar proprietatea ta cu tranzacțiile reale din zonă. Evaluarea e gratuită.\n📞 Sună sau WhatsApp: 0762 051 581\n#vandcasa #evaluareimobiliara #consultantimobiliar"
+  },
+  {
+   "id": "devino-agent",
+   "fisier": "filmulete/devino-agent.mp4",
+   "tip": "devino agent",
+   "text": "Vrei un venit în plus, lucrând de acasă?\nTe învăț meseria de agent imobiliar, pas cu pas. Nu ai nevoie de experiență, ai nevoie de seriozitate.\nDetalii: dana-dominteanu.neocities.org (secțiunea „Devino agent”)\n📞 Sună sau WhatsApp: 0762 051 581\n#agentimobiliar #venitsuplimentar #imobiliare"
+  },
+  {
+   "id": "sfat-cumparatori",
+   "fisier": "filmulete/sfat-cumparatori.mp4",
+   "tip": "sfat cumparatori",
+   "text": "Înainte să dai un avans, cere 3 lucruri:\n1. Extras de carte funciară recent.\n2. Certificat energetic.\n3. Dovada că nu sunt datorii la asociație.\nDurează o zi. Te scutește de ani de probleme.\n📞 Sună sau WhatsApp: 0762 051 581\n#cumparlocuinta #sfatimobiliar #consultantimobiliar"
+  },
+  {
+   "id": "cum-lucrez",
+   "fisier": "filmulete/cum-lucrez.mp4",
+   "tip": "cum lucrez",
+   "text": "Cum vând o proprietate, în 5 pași:\n1. Discuția inițială. 2. Analiza pieței și prețul corect. 3. Strategia. 4. Negocierea. 5. Actele, până la semnare.\nFără surprize. Știi mereu unde suntem.\n📞 Sună sau WhatsApp: 0762 051 581\n#vandapartament #consultantimobiliar #imobiliare"
+  },
+  {
+   "id": "cifrele-mele",
+   "fisier": "filmulete/cifrele-mele.mp4",
+   "tip": "cifrele mele",
+   "text": "Peste 20 de ani în imobiliare. 85+ proprietăți tranzacționate. 45 de zile timp mediu de vânzare. 98% clienți mulțumiți.\nTe gândești să vinzi în 2027? Hai să vorbim din timp.\n📞 Sună sau WhatsApp: 0762 051 581\n#imobiliare #consultantimobiliar #bucuresti"
+  }
+ ]
+}
