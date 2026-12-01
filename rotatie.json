@@ -15,37 +15,37 @@
   "luni": [
    "proprietate-1",
    "sfat-vanzatori",
-   "cum-lucrez"
+   "proprietate-4"
   ],
   "marti": [
-   "sfat-vanzatori",
-   "proprietate-1",
-   "cifrele-mele"
+   "proprietate-2",
+   "devino-agent",
+   "proprietate-5"
   ],
   "miercuri": [
-   "devino-agent",
+   "proprietate-3",
    "sfat-cumparatori",
-   "proprietate-1"
+   "proprietate-6"
   ],
   "joi": [
-   "proprietate-1",
-   "devino-agent",
-   "cum-lucrez"
+   "proprietate-4",
+   "cum-lucrez",
+   "proprietate-7"
   ],
   "vineri": [
-   "sfat-cumparatori",
-   "proprietate-1",
-   "sfat-vanzatori"
+   "proprietate-5",
+   "cifrele-mele",
+   "proprietate-1"
   ],
   "sambata": [
-   "cum-lucrez",
+   "proprietate-6",
    "devino-agent",
-   "proprietate-1"
+   "proprietate-2"
   ],
   "duminica": [
-   "cifrele-mele",
+   "proprietate-7",
    "sfat-cumparatori",
-   "proprietate-1"
+   "proprietate-3"
   ]
  },
  "filmulete": [
@@ -84,6 +84,43 @@
    "fisier": "filmulete/cifrele-mele.mp4",
    "tip": "cifrele mele",
    "text": "Peste 20 de ani în imobiliare. 85+ proprietăți tranzacționate. 45 de zile timp mediu de vânzare. 98% clienți mulțumiți.\nTe gândești să vinzi în 2027? Hai să vorbim din timp.\n📞 Sună sau WhatsApp: 0762 051 581\n#imobiliare #consultantimobiliar #bucuresti"
+  },
+  {
+   "id": "proprietate-2",
+   "fisier": "filmulete/proprietate-2.mp4",
+   "tip": "proprietate",
+   "text": "Garsonieră renovată și mobilată, Sector 3.\n22 mp, etaj 4/4, bloc reabilitat, aproape de metrou. Gata de mutat.\nPreț: 41.500 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#garsoniera #imobiliare #bucuresti #sector3"
+  },
+  {
+   "id": "proprietate-3",
+   "fisier": "filmulete/proprietate-3.mp4",
+   "tip": "proprietate",
+   "text": "Casă cu 3 camere și curte, Sector 3.\n64 mp utili, teren 150 mp, aproape de parc și lac. Liberă imediat.\nPreț: 125.000 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#casadevanzare #imobiliare #bucuresti #sector3"
+  },
+  {
+   "id": "proprietate-4",
+   "fisier": "filmulete/proprietate-4.mp4",
+   "tip": "proprietate",
+   "text": "Garsonieră decomandată, Sector 3.\n32 mp, etaj 3, balcon, bloc anvelopat, la 2 minute de metrou.\nPreț: 65.000 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#garsoniera #imobiliare #bucuresti #sector3"
+  },
+  {
+   "id": "proprietate-5",
+   "fisier": "filmulete/proprietate-5.mp4",
+   "tip": "proprietate inchiriere",
+   "text": "DE ÎNCHIRIAT: apartament 2 camere, Sector 3.\n40 mp, decomandat, la 1 minut de metrou. Liber, te muți imediat.\nChirie: 350 € / lună.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#deinchiriat #apartament #bucuresti #sector3"
+  },
+  {
+   "id": "proprietate-6",
+   "fisier": "filmulete/proprietate-6.mp4",
+   "tip": "proprietate",
+   "text": "Apartament 3 camere, renovat complet, Sector 3.\n60 mp, etaj 3/4, centrală proprie, boxă, loc de parcare.\nPreț: 125.000 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#apartament3camere #imobiliare #bucuresti #sector3"
+  },
+  {
+   "id": "proprietate-7",
+   "fisier": "filmulete/proprietate-7.mp4",
+   "tip": "proprietate",
+   "text": "Garsonieră 22 mp, Sector 3.\nEtaj 6/10, aproape de hipermarket. Vânzare sau schimb.\nPreț: 46.000 €.\nDetalii și poze: dana-dominteanu.neocities.org\n📞 Sună sau WhatsApp: 0762 051 581\n#garsoniera #imobiliare #bucuresti #sector3"
   }
- ]
+ ],
+ "note": "Proprietatile 1-7: 2 pe zi (09:30 si 19:30), 1 sfat la 13:30. Nu se foloseste poza 05_etaj_hol_birouri (veche) si nici p6-07/p6-09. Proprietate-5 = DE INCHIRIAT. Doar 'Sector 3', fara cartier/statie."
 }
